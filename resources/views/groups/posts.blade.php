@@ -25,10 +25,6 @@
             <nav class="flex justify-center space-x-8">
                 <a href="#chat" id="tab-chat"
                     class="pb-2 text-gray-300 hover:text-blue-400 border-b-2 border-blue-400">Chat</a>
-                <a href="#media"
-                    class="pb-2 text-gray-300 hover:text-blue-400 border-b-2 border-transparent hover:border-blue-400">Media</a>
-                <a href="#favorite"
-                    class="pb-2 text-gray-300 hover:text-blue-400 border-b-2 border-transparent hover:border-blue-400">Favorite</a>
             </nav>
         </div>
 
